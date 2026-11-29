@@ -2,7 +2,7 @@
   "name": "shadcn-calendar-demo",
   "private": true,
   "version": "0.0.0",
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "scripts": {
     "dev": "vite",
     "build": "bun run tsc && vite build",
@@ -27,12 +27,12 @@
     "clsx": "^2.1.1",
     "date-fns": "^4.4.0",
     "jotai": "^3.0.2",
-    "lucide-react": "^1.75.0",
+    "lucide-react": "^1.80.0",
     "nuqs": "^2.10.3",
     "react": "^19.3.1",
     "react-day-picker": "^10.0.2",
     "react-dom": "^19.3.1",
-    "tailwind-merge": "^3.7.0"
+    "tailwind-merge": "^3.7.1"
   },
   "devDependencies": {
     "@chromatic-com/storybook": "^5.6.0",
@@ -44,7 +44,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@testing-library/dom": "^10.4.2",
     "@testing-library/react": "^16.3.3",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/react": "^19.3.2",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
